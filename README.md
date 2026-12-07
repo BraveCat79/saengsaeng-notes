@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (333편)
+## 글 목록 (334편)
 
+- [미닉스 미니 김치냉장고 39L, 김장 김치까지 넣어도 되나요](https://m.blog.naver.com/zova/224506296302) · 2026-12-06
 - ["단풍 보고 도토리묵까지" 뱀사골 단풍제 11월 7일 하루 열린다](https://m.blog.naver.com/zova/224462421731) · 2026-11-02
 - ["8월에 냈는데요?" 주민세 독촉장이 10월에 날아온 이유](https://m.blog.naver.com/zova/224462427853) · 2026-11-02
 - [산진라디오 WR-9 평점 4.79, 걸리는 건 창가 없는 자리](https://m.blog.naver.com/zova/224462577404) · 2026-11-02
