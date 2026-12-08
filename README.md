@@ -5,9 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (336편)
+## 글 목록 (337편)
 
 - [비정규직 공정수당 129만 1,000원이 248만 8,000원 되기까지](https://m.blog.naver.com/zova/224507118865) · 2026-12-07
+- [아파트 1층 값은 5~15% 싸지만.. 피할 라인은 따로 있다](https://m.blog.naver.com/zova/224507579428) · 2026-12-07
 - [미닉스 미니 김치냉장고 39L, 김장 김치까지 넣어도 되나요](https://m.blog.naver.com/zova/224506296302) · 2026-12-06
 - ["한 봉투는 안 되는구나" 굿윌스토어 방문수거 전 피할 것 3가지](https://m.blog.naver.com/zova/224506362944) · 2026-12-06
 - ["단풍 보고 도토리묵까지" 뱀사골 단풍제 11월 7일 하루 열린다](https://m.blog.naver.com/zova/224462421731) · 2026-11-02
