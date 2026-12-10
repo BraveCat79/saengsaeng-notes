@@ -5,10 +5,12 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (347편)
+## 글 목록 (349편)
 
+- [심진화를 3시간 울린 '그 사람', 실명은 끝내 안 밝혔다](https://m.blog.naver.com/zova/224510561782) · 2026-12-10
 - [흑백요리사3 이연복 말고 '이 셰프' 팀이 흑수저라니](https://m.blog.naver.com/zova/224509220720) · 2026-12-09
 - [문무 순간 시청률 6.5% 장면에서 김춘추는 왜 상대등을 마다했을까?](https://m.blog.naver.com/zova/224509226623) · 2026-12-09
+- [유일무이 로맨스 OST, 조이가 직접 불렀다](https://m.blog.naver.com/zova/224509371892) · 2026-12-09
 - ["진짜 캠페인 영상이냐" 장현성 동상이몽2 아들 준우의 등교 전 아침](https://m.blog.naver.com/zova/224509607862) · 2026-12-09
 - [경주기행 징역 15년이 8년으로 줄자 엄마가 꺼낸 선택](https://m.blog.naver.com/zova/224509819544) · 2026-12-09
 - [100일의 거짓말 시청률 16.6% 박진영, 9일 유퀴즈서 상탈신 뒷얘기](https://m.blog.naver.com/zova/224510043392) · 2026-12-09
