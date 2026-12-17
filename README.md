@@ -5,8 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (387편)
+## 글 목록 (389편)
 
+- [황재균 라디오스타 영상편지, 윤석민이 '너?' 하고 놀란 994회](https://m.blog.naver.com/zova/224519611511) · 2026-12-17
+- [라디오스타 재방송 시간만 찾지 마세요 최산 턱걸이 리본 풀기 장면](https://m.blog.naver.com/zova/224519776083) · 2026-12-17
 - [제이블랙 동상이몽2 NEON 원작자 부부, 스튜디오가 감탄한 합동 무대](https://m.blog.naver.com/zova/224517890872) · 2026-12-16
 - [미운 우리 새끼 521회 서인영이 린에게 건넨 500만 원 '이것'](https://m.blog.naver.com/zova/224517959618) · 2026-12-16
 - ["성남 토박이였다고?" 제이블랙 혼혈 해명, 증조부까지 짚은 대답](https://m.blog.naver.com/zova/224517970415) · 2026-12-16
