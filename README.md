@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (407편)
+## 글 목록 (408편)
 
+- [강남 미우새 포켓몬 카드 근황… 휴지 되면 담배 피우겠다는 8개월 수집](https://m.blog.naver.com/zova/224524575139) · 2026-12-21
 - [솔비 전지적 참견 시점 429회, 엄마가 건넨 건강식품 한 박스](https://m.blog.naver.com/zova/224523368502) · 2026-12-20
 - [권해효는 왜 기프트 5회에 딸 윤서진 머리로 나타났을까?](https://m.blog.naver.com/zova/224523514417) · 2026-12-20
 - ["5명의 천사들이야" 강소라 전참시 투바투 덕질 예고, 두 딸 엄마의 자유시간](https://m.blog.naver.com/zova/224523537518) · 2026-12-20
