@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (433편)
+## 글 목록 (434편)
 
+- [초2 여아 선물 6가지, '8세 이상' 표기에 걸리는 건 두 개였어요](https://m.blog.naver.com/zova/224530068503) · 2026-12-25
 - [마니또 선물 뭐가 좋을까? 잘 모르는 회사 동료에게 건넬 실용템 6가지](https://m.blog.naver.com/zova/224528787639) · 2026-12-24
 - [최홍만 라디오스타 문신 지우지 못한 이유.. 전 연인 등에는 그의 이니셜](https://m.blog.naver.com/zova/224528837990) · 2026-12-24
 - [김지석 얼굴 부상 왜? 일본 출장 새벽에 불 안 켜고 걷다 10바늘 꿰맨 사연](https://m.blog.naver.com/zova/224528843250) · 2026-12-24
