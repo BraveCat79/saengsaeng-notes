@@ -5,8 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (472편)
+## 글 목록 (474편)
 
+- [이선민 2관왕, MBC 연예대상 베스트커플상은 원이·유영우와 셋이 받았다](https://m.blog.naver.com/zova/224536031722) · 2026-12-30
+- [라디오스타 연예대상 공로상 소감에 김구라가 철제 의자를 꺼낸 이유는?](https://m.blog.naver.com/zova/224536049318) · 2026-12-30
 - [결혼지옥 국제부부 재혼 전 동거에 전남편 대답은 "YES"였다](https://m.blog.naver.com/zova/224534647806) · 2026-12-29
 - [말자쇼 김영희 축의금 왜 남동생에게만 줬나? 엄마의 대답은 "딱하지 않냐"](https://m.blog.naver.com/zova/224534762871) · 2026-12-29
 - [말자쇼 재방송 시간 못 맞췄다면? 김수용 나온 48회 바로 찾는 곳](https://m.blog.naver.com/zova/224535002592) · 2026-12-29
