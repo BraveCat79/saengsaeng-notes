@@ -5,8 +5,11 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (480편)
+## 글 목록 (483편)
 
+- [홍진경 비보티비 딸 고백.. 2주 몰아 보고 몇 달씩 떨어져 지낸 사연](https://m.blog.naver.com/zova/224537404844) · 2026-12-31
+- [유연석은 어떻게 하루에 MBC·SBS 최우수상 2개를 다 받았을까?](https://m.blog.naver.com/zova/224537412810) · 2026-12-31
+- ["3년 동안 한 번도 안 불렀다" 틈만나면 재방송으로 보는 허경환 여의도 편](https://m.blog.naver.com/zova/224537608488) · 2026-12-31
 - [MBC every1 30일 전참시는 3번, 놀면 뭐하니는 밤 9시 33분 딱 1번](https://m.blog.naver.com/zova/224536025606) · 2026-12-30
 - [이선민 2관왕, MBC 연예대상 베스트커플상은 원이·유영우와 셋이 받았다](https://m.blog.naver.com/zova/224536031722) · 2026-12-30
 - [라디오스타 연예대상 공로상 소감에 김구라가 철제 의자를 꺼낸 이유는?](https://m.blog.naver.com/zova/224536049318) · 2026-12-30
