@@ -5,8 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova
 - 글 목록 페이지: https://bravecat79.github.io/saengsaeng-notes/
 
-## 글 목록 (488편)
+## 글 목록 (490편)
 
+- [부산 아늑호텔 2곳 1월 1박 7만~15만 원대, 해운대와 기장 조식 차이](https://m.blog.naver.com/zova/224538864997) · 2027-01-01
+- [장인어른 생신 선물, 취향 몰라도 격 있게 드릴 여섯 가지](https://m.blog.naver.com/zova/224538938783) · 2027-01-01
 - [홍진경 비보티비 딸 고백.. 2주 몰아 보고 몇 달씩 떨어져 지낸 사연](https://m.blog.naver.com/zova/224537404844) · 2026-12-31
 - [유연석은 어떻게 하루에 MBC·SBS 최우수상 2개를 다 받았을까?](https://m.blog.naver.com/zova/224537412810) · 2026-12-31
 - ["3년 동안 한 번도 안 불렀다" 틈만나면 재방송으로 보는 허경환 여의도 편](https://m.blog.naver.com/zova/224537608488) · 2026-12-31
